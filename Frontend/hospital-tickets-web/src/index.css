@@ -1,0 +1,59 @@
+
+@import "tailwindcss";
+
+/* ==========================================
+   HOSPITAL TICKETS - DESIGN SYSTEM
+   ========================================== */
+
+@theme {
+    /* Tipografía */
+    --font-sans: "Segoe UI", sans-serif;
+
+    /* Colores principales */
+    --color-primary: #1e3a5f;
+    --color-primary-hover: #172f4d;
+
+    --color-secondary: #0f766e;
+    --color-secondary-hover: #115e59;
+
+    /* Fondos */
+    --color-background: #f8fafc;
+    --color-surface: #ffffff;
+
+    /* Textos */
+    --color-text-primary: #1e293b;
+    --color-text-secondary: #64748b;
+
+    /* Bordes */
+    --color-border: #e2e8f0;
+
+    /* Estados */
+    --color-success: #16a34a;
+    --color-warning: #d97706;
+    --color-danger: #dc2626;
+    --color-info: #2563eb;
+}
+
+/* ==========================================
+   ESTILOS GLOBALES
+   ========================================== */
+
+@layer base {
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: var(--font-sans);
+        background-color: var(--color-background);
+        color: var(--color-text-primary);
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+        font: inherit;
+    }
+}
